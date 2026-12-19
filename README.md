@@ -21,9 +21,9 @@ The walking skeleton needs to have a front end where a user can browse a list of
 ### Steps to achieve Walking Skeleton
 
 - [x] create dotnet solution, gitignore, and webapi project
-- [ ] create simple recipe model
-- [ ] return list of recipes from GET request
-- [ ] store recipes in database and seed database
+- [x] create simple recipe model
+- [x] return list of recipes from GET request
+- [x] store recipes in database and seed database
 - [ ] create TypeScript React project
 - [ ] add CORS policy
 - [ ] create TypeScript service to fetch recipes

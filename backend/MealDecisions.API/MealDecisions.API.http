@@ -1,6 +1,6 @@
-@MealDecisions.API_HostAddress = http://localhost:5175
+@MealDecisions.API_HostAddress = http://localhost:5175/api
 
-GET {{MealDecisions.API_HostAddress}}/weatherforecast/
+GET {{MealDecisions.API_HostAddress}}/recipe/
 Accept: application/json
 
 ###
