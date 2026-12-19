@@ -24,8 +24,8 @@ The walking skeleton needs to have a front end where a user can browse a list of
 - [x] create simple recipe model
 - [x] return list of recipes from GET request
 - [x] store recipes in database and seed database
-- [ ] create TypeScript React project
-- [ ] add CORS policy
-- [ ] create TypeScript service to fetch recipes
+- [x] create TypeScript React project
+- [x] add CORS policy
+- [x] create TypeScript service to fetch recipes
 - [ ] create component to show recipes
 - [ ] add react router to have navigation link to see the recipes.
